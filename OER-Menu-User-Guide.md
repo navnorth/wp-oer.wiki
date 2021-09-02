@@ -13,31 +13,78 @@ You will be able to Add a resource, Edit a resource, View a resource, and Move a
 # Add Resource
 #### 1. Click the `Add Resources` button.
 You will then be redirected to the Add Resource page where you can add all the needed information of a resource.
-The following are the fields that are editable.
+The following are the fields that are editable:
+
 a. Add Title
+
 b. Gutenberg Block
-Open Resource Meta Fields
+
+#### Open Resource Meta Fields:
+
 c. Resource URL
+
 d. Highlight
+
 e. Grade
+
 f. Age Levels
+
 g. Instructional Time
+
 h. Creative Commons License
+
 i. Format
+
 j. Date Created
+
 k. Date Created Estimate
+
 l. Date Modified
+
 m. Media Type
+
 n. Learning Resource Type
+
 o. Interactivity
+
 p. Use Rights URL
+
 q. Is based on URL
+
 r. Standards
-s.
-t.
-u.
-v.
-w.
-x.
-y.
-z.
+
+#### Author Information:
+
+s. Type
+
+t. Name
+
+u. URL
+
+v. Email Address
+
+w. Author
+
+#### Publisher Information:
+
+x. Name
+
+y. URL
+
+z. Email Address
+
+#### Repository Information:
+
+a.a. External Repository
+
+a.b. Repository Record URL
+
+a.c. Citation
+
+a.d. Sensitive Material Warning
+
+#### Related Resources:
+
+a.e. Add Related Resources
+
+
