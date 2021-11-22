@@ -34,5 +34,25 @@ If this is chosen, it will take a screenshot on newly created resource by using 
 ## Styles
 This setting allows you to make adjustments to the look and feel of the OER pages. For more fine-tuned customizations, additional CSS can be provided to be included on all OER pages.
 
+#### Import Bootstrap CSS & JS libraries
+This allows you to make adjustments in and check whether your WordPress already includes Bootstrap.
+
+#### Display Subjects menu on Subject Area pages
+This will list all subject areas in the left column of Subject Area pages—may conflict with themes using left navigation.
+
+#### Import Fontawesome CSS
+This allows you to make adjustments in and check whether your WordPress theme already includes Font Awesome.
+
+### Hide Page Titles
+There are some themes which already have a built-in display of the page title. This allows you to hide the page title of the following pages: 
+* Subject Area pages
+* Resource pages
+
+### Additional CSS
+This allows you to add your own CSS sitewide.
+
+### Additional CSS for Plugin Pages
+This allows you to add your own CSS in Plugin Pages only.
+
 ## Meta Data Fields
 This settings allows you to update the placeholder text of the Meta Data fields.
