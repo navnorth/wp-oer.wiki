@@ -2,7 +2,7 @@
 The Resource fields lets you add more information about the Resource. These include:
 
 ### Open Resource Meta Fields
-The meta fields allows you to describe and add basic information about the resource. You can update the following:
+Open Resource Meta Fields allow you to describe and add basic information about the resource. You can update the following:
 * Resource URL - The URL of the resource. You can also select if the resource is a highlight. May also be left blank because upon saving, the URL of the resource you are updating is automatically added here.
 * Age Levels - The specific age level targeted for the resource.
 * Instructional Time - The time dedicated for teaching the resource.
@@ -19,47 +19,47 @@ The meta fields allows you to describe and add basic information about the resou
 * Standards - This allows you to link the standards you have added from the `Standards` page.
 
 ### Author Information
-This describes the information of the author that created the resource.
-* Type - This allows you to add what type of author the resource was created: Individual or Organization.
-* Name - This allows you to add the name type of the individual author or organization.
-* URL - This allows you to add the website URL of the author if they have.
-* Email Address - This allows you to add the email address of the author.
+Author Information section allows you to add more information about the author of the resource.
+* Type - The type of author who created the resource: Individual or Organization.
+* Name - The name of the individual author or the organization.
+* URL - The website URL of the author if they have one.
+* Email Address - The email address of the author.
 ** The `Add button` allows you to add another author for the resource.
 
 ### Publisher Information
-This describes the information of the publisher of the resource.
-* Name - This allows you to add the name of the publisher.
-* URL - This allows you to add the website URL of the publisher.
-* Email Address - This allows you to add the email address of the publisher.
+Publisher Information section allows you to add more information about the publisher of the resource.
+* Name - The name of the publisher.
+* URL - The website URL of the publisher.
+* Email Address - The email address of the publisher.
 
 ### Repository Information
-This describes the repository information about the resource.
-* External Repository - This allows you to add the name of the external repository.
-* Repository Record URL - This allows you to add the website URL of the external repository.
-* Citation - This allows you to add a description of the repository.
-* Sensitive Material Warning - This allows you to add a warning to users that a resource has a sensitive material.
-* Transcription - This allows you to add the transcription of the resource.
+Repository Information sections allows you to add more information about the repository, citation, and other related texts to the resource.
+* External Repository - The name of the external repository.
+* Repository Record URL - The website URL of the external repository.
+* Citation - The citation of the resource.
+* Sensitive Material Warning - A warning for users if the resource contains sensitive material.
+* Transcription - The transcription of the resource.
 
 ### Related Resources
-This allows you to add the similar resources of the newly added resource by searching for them in the Add Related Resource widget.
+Related Resources allows you to add existing resources that are similar or related to the resource. Multiple resources can be selected from the Add Related Resource widget.
 
 ***
 ## Media Types
-OER Resources can be any of the following: images, document, website, audio, and video.
+OER Resources can be any of the following: Image, Document, Website, Audio, or Video.
 
 ### Image
-This allows you to set the resource as image. Upon viewing the resource, the featured block will be set to an image.
+Allows you to set the resource as `Image`. When viewing the resource, it displays the template for Image Resources.
 
 ### Document
-This allows you to set the resource as a document. Upon viewing the resource, the featured block will be set to a document.
+Allows you to set the resource as a `Document`. When viewing the resource, it displays the template for Document Resources.
 
 ### Website
-This allows you to set the resource as a website. Upon viewing the resource, the featured block will be set to a website.
+Allows you to set the resource as a `Website`. When viewing the resource, it displays the template for Website Resources.
 
 ### Audio
-This allows you to set the resource as an audio. Upon viewing the resource, the featured block will be set to an audio.
+Allows you to set the resource as an `Audio`. When viewing the resource, it displays the template for Audio Resources.
 
 ### Video
-This allows you to set the resource as a video. Upon viewing the resource, the featured block will be set to a video.
+Allows you to set the resource as a `Video`. UWhen viewing the resource, it displays the template for Video Resources.
 
 
