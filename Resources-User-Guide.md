@@ -3,19 +3,19 @@ The Resource fields lets you add more information about the Resource. These incl
 
 ### Open Resource Meta Fields
 The meta fields allows you to describe and add basic information about the resource. You can update the following:
-* Resource URL - This allows you to add the URL of the resource and select if it will be highlighted on the resource page. Can be set to blank as upon saving, the URL of the resource you are updating will be automatically added here.
-* Age Levels - This allows you to add the specific age level targeted for the resource.
-* Instructional Time - This allows you to add the time dedicated for teaching the resource.
-* Creative Commons License - You will be able to select the specific Creative Commons License from the dropdown.
-* Format -  This allows you to add the format of the resource.
-* Date Created - This allows you to add the date the resource was created.
-* Date Created Estimate - This allows you to add the estimated date the resource was created.
-* Date Modified - This allows you to add the date the resource was modified.
-* Media Type - This allows you to select what type of resource you are adding. These are the following: images, document, website, audio, and video.
-* Learning Resource Type - This allows you to add the Learning Resource Type of the resource.
-* Interactivity - This allows you to add the type of interactivity the resource is. 
-* Use Rights URL - This allows you to add the Use Rights URL. 
-* Is based on URL - This allows you to add the Use Rights URL is based on what specific URL. 
+* Resource URL - The URL of the resource. You can also select if the resource is a highlight. May also be left blank because upon saving, the URL of the resource you are updating is automatically added here.
+* Age Levels - The specific age level targeted for the resource.
+* Instructional Time - The time dedicated for teaching the resource.
+* Creative Commons License - The Creative Commons License of the Resource which can be selected from the dropdown.
+* Format -  The format of the resource.
+* Date Created - The date when the resource was created.
+* Date Created Estimate - The estimated date when the resource was created.
+* Date Modified - The date when the resource was last modified.
+* Media Type - The type of resource you are adding. These are the following: images, document, website, audio, and video.
+* Learning Resource Type - The Learning Resource Type of the resource.
+* Interactivity - The type of interactivity for the resource. 
+* Use Rights URL - The Use Rights URL of the resource. 
+* Is based on URL - The URL where the resource is based on. 
 * Standards - This allows you to link the standards you have added from the `Standards` page.
 
 ### Author Information
