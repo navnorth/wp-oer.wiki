@@ -1,51 +1,56 @@
 ## Gutenberg Blocks
-Gutenberg blocks enable you to insert a specific type of content into your post and then edit it separately from the other blocks which makes it easier to create more visually appealing.. You can completely reorganize the structure of a post or page with a single mouse click and drag. This is accomplished by providing a library of pre-built elements, or 'blocks.' Each block can be altered and placed to a page or post. There are blocks for handling basic components like text and graphics, as well as complex capabilities (such as buttons and tables). Blocks enable you to create rich posts without knowing any code.
+Gutenberg blocks lets you insert a specific type of content into your post and edit it separately from other blocks which makes it easier to create more visually appealing pages and posts. You can completely reorganize the structure of a post or page with a single click and drag. This is accomplished by providing a library of pre-built elements, or 'blocks.' Each block can be altered and placed to a page or post. There are blocks for handling basic components like text and graphics, as well as complex capabilities (such as buttons and tables). Blocks allow you to create rich posts without knowing any code.
 
-In choosing a block, you can either click the + button below the Add Title section or start typing a block in the field. You can also click the + button at the header. To edit the contents of a certain block, you need to click the Settings button for the Block settings panel to be displayed and click the Block tab. Changes made to the block are displayed immediately in the block editor.
+When adding a block, you can click the `+` button below the Add Title section or type `/` to display a dropdown of blocks. To edit the contents of a block, select the block first and click Block on the right sidebar to display the block's settings. Changes made to the block are displayed immediately in the editor.
 
 ***
 ## OER Blocks
-### WP OER Subject Resources Block
+
+### OER Subject Resources Block
 This block displays the list of resources according to subject areas.
-
-##### OER Subject Resource Options:
-* You can select the subject areas you intend to be displayed in the block. As you select a subject area, the resources which are related it will be displayed in the block.
+#### Block Settings
+##### Subject(s)
+* Select the subject areas you intend to display in the block.
 ##### Number of Resources to be Displayed
-* You can select a range of resources to be displayed from 5, 10, 15, 20, 25, and 30.
+* Select the number of resources to be displayed from `5`, `10`, `15`, `20`, `25`, and `30`.
 ##### Sorting
-* You can select the default sort option for the list of resources. The options are Date Updated, Date Added, and Title A-Z.
-
-### OER Resource
-This block displays a selected resource and its content. This allows you to easily see the information about a certain resource.
-
-##### Resource
-* You can select the specific resource you want to be displayed in the block.
-##### Alignment
-* You can select the alignment of the resource: Left, Center, Right
-##### Width in pixels (optional)
-* You can set the width of the resource thumbnail.
-
-You also have the option set to show the following information in the block:
-* Thumbnail
-* Title
-* Description
-* Subject Areas
-* Grade Levels
-* Block with Border
+* Select the default sort option for the list of resources from `Date Updated`, `Date Added`, and `Title A-Z`
 
 ### OER Subjects Index
-This is the block version of the OER Subjects Index Shortcode. This block displays all the OER subjects.
-
-##### OER Subjects Index Options:
-* You can update the display of the block here.
+This block displays all of the OER subjects.
+#### Block Settings
 ##### Size
-* The size of the thumbnails can be updated: Small, Medium Large
+* Select the size of the thumbnail boxes from `Small`, `Medium`, and `Large`
 ##### Columns
-* You can update the number of columns for the subjects: 1-4
+* Select the number of columns where the subjects are display (`1-4`)
+##### Show Count
+* Display a count of how many resources are in each subject
+##### Show Sublevels
+* Display the sublevels of each subject
 
-You also have the option set to show the following information in the block:
-* Count - The number of resources related to the subject will be displayed in the thumbnail.
-* Sub-levels - By allowing this, you will be able to see the list of sub-levels a subject has by clicking the thumbnail.
+### OER Resource Block
+This block displays a single resource and its content.
+#### Block Settings
+##### Resource
+* Select the resource to display in the block
+##### Alignment
+* Select the alignment of the block contents from `Left`, `Center`, and `Right`
+##### Width in Pixels
+* The block's width
+* Optional
+##### Show Thumbnail
+* Display the thumbnail of the resource
+* If the resource does not have a featured image, the default thumbnail for the resource type is displayed
+##### Show Title
+* Display the title of the resource
+##### Show Description
+* Display the description of the resource
+##### Show Subjects
+* Display the subjects of the resource
+##### Show Grade Levels
+* Display the grade levels of the resource
+##### Show Block with Border
+* Display a border around the resource
 
 ***
 ## Curriculum Blocks
