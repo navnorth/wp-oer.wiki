@@ -1,9 +1,9 @@
 ## Resource Fields
-In the resource fields, you will be able to describe what the information the resources has which includes the ...
+The Resource fields lets you add more information about the Resource. These include:
 
 ### Open Resource Meta Fields
-The meta fields allows you to describe and add the basic information of the resource. You will be able to update the following:
-* Resource URL - This allows you to add the URL of the resource and select if it will be highlighted on the resource page. This may be set to blank as upon saving, the URL of the resource you are updating will be automatically added here.
+The meta fields allows you to describe and add basic information about the resource. You can update the following:
+* Resource URL - This allows you to add the URL of the resource and select if it will be highlighted on the resource page. Can be set to blank as upon saving, the URL of the resource you are updating will be automatically added here.
 * Age Levels - This allows you to add the specific age level targeted for the resource.
 * Instructional Time - This allows you to add the time dedicated for teaching the resource.
 * Creative Commons License - You will be able to select the specific Creative Commons License from the dropdown.
