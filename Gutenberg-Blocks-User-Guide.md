@@ -10,11 +10,11 @@ When adding a block, you can click the `+` button below the Add Title section or
 This block displays the list of resources according to subject areas.
 #### Block Settings
 ##### Subject(s)
-* Select the subject areas you intend to display in the block.
+* Select the subject areas you intend to display in the block
 ##### Number of Resources to be Displayed
-* Select the number of resources to be displayed from `5`, `10`, `15`, `20`, `25`, and `30`.
+* Select the number of resources to display from `5`, `10`, `15`, `20`, `25`, and `30`
 ##### Sorting
-* Select the default sort option for the list of resources from `Date Updated`, `Date Added`, and `Title A-Z`
+* Select the default sorting for the list of resources from `Date Updated`, `Date Added`, and `Title A-Z`
 
 ### OER Subjects Index
 This block displays all of the OER subjects.
@@ -53,40 +53,38 @@ This block displays a single resource and its content.
 * Display a border around the resource
 
 ***
-## Curriculum Blocks
+## OER Curriculum Blocks
 
 ### Curriculum Thumbnail Block
-This allows you to add a curriculum thumbnail to the block. This allows you to easily see the featured image of a certain curriculum.
+This block displays the thumbnail of a curriculum that acts as a shortcut for the curriculum page.
+#### Block Settings
+##### Select Curriculum Dropdown
+* Select which curriculum to display
 
 ### Curriculum List
 This block allows you to add a list of curriculum based on subject.
-
-##### Curriculum Block Settings:
-##### Subjects
-* You can select the subject you intend to be displayed in the block. As you select a subject, the list of created curriculum will be displayed in the block.
+#### Block Settings
 ##### Add Subject
-* If the subjects are not in the subjects list, you can add them using the Add Subject button.
+* Select the subject to display its related curriculum.
 ##### Posts Per Page
-* You can select a range of resources to be displayed from 5, 10, 15, 20, 25, and 30.
+* Select the number of curriculum to display from `5`, `10`, `15`, `20`, `25`, and `30`.
 ##### Sort By
-* You can select the default sort option for the list of resources. The options are Date Updated, Date Added, and Title A-Z.
+* Select the default sorting for the list of curriculum from `Date Updated`, `Date Added`, and `Title A-Z`
 
 ### Featured Curriculum Slider
 This block allows you to add OER curriculum and resources in a slider.
-
-##### Curriculum Featured Block Settings:
+#### Block Settings
 ##### Block Title
-* You can update the block title as preferred.
+* Custom title for the block
 ##### Block Width
-* You can update the width of the block.
-#### Featured List
-* This option allows you to add or remove the resources or curriculum that will be displayed in the slider.
-
-Slider settings:
-* Minimum Slides - This allows you to select the minimum slides that will be displayed in the block.
-* Maximum Slides - This allows you to select the maximum slides that will be displayed in the block. 
-* Move Slides - This allows you to select the number of moves the slides can be navigated.
-* Slide Width - This allows you to update the width of the slide.
-* Slide Margin - This allows you to update the margin of the slide.
-* Description Length - This allows you to update the length of the description that can be seen in the block.
-* Image Height - This allows you to update the height of the featured images of the resource or curriculum that will be displayed in the block.
+* Custom width for the block
+##### Featured List
+* Select which Resources/Curriculum to display
+##### Slider Settings
+* Minimum Slides - Select the minimum number of slides to display
+* Maximum Slides - Select the maximum number of slides to display 
+* Move Slides - Select how many slides to move during transition
+* Slide Width - Custom width of each slide
+* Slide Margin - Select the width between slides
+* Description Length - Length of description to display
+* Image Height - Custom height of each slide image
