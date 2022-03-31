@@ -12,7 +12,7 @@ These are the minimum system requirements that will be used in setting up WP-OER
 - Tested up to: 5.9.0
 - PHP Version: 7.0 or higher
 
-## Installation
+# Installation
 1. Log in to your site’s Dashboard (e.g. www.yourwebsite.com/wp-admin)
 2. Click on the “Plugins” tab in the left panel, then click “Add New”.
 3. Search for “WP OER” and the latest version will appear at the top of the list of results.
@@ -22,19 +22,19 @@ These are the minimum system requirements that will be used in setting up WP-OER
 7. Choose to import resources, subject areas, academic standards, and resource thumbnails.
 8. Visit the “Settings” page of WP OER to customize styles and display options.
 
-## Sample Content
-### Settings - WP OER
+# Sample Content
+## Settings - WP OER
 
 <img width="876" alt="Screen Shot 2022-03-27 at 1 03 55 AM" src="https://user-images.githubusercontent.com/79755505/160249912-396d4c1f-ae70-4f89-9657-315e9ea4591d.png">
 
-This page allows the user to adjust the settings as necessary for the installation.
+Allows the user to adjust the settings.
 
-### Import - OER
+## Import - OER
 <img width="935" alt="Screen Shot 2022-03-27 at 1 03 46 AM" src="https://user-images.githubusercontent.com/79755505/160250222-d6b76b6e-9a4c-47c0-8089-217473c8bd8b.png">
 
-This page allows the user to import data sets to the OER tool.
+Allows the user to import data sets to the OER tool.
 
-### Resources
+## Resources
 <img width="1436" alt="Screen Shot 2022-03-27 at 1 02 56 AM" src="https://user-images.githubusercontent.com/79755505/160249863-51493d00-02ba-4e87-a2dc-f66d910fde07.png">
 .
-This page displays the list of all of the resources that have been created using WP-OER.
+Displays the list of all of the resources created using WP-OER.
